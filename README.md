@@ -42,10 +42,7 @@ Project Files
 - Excel Workbook: Original data, cleaned data, and Pivot Table summaries.
 - Power BI Dashboard: Interactive sales performance dashboard.
 - Dashboard Preview: Screenshot of the completed dashboard.
-
-Dashboard Preview
-![Lukas Buttersteak Sales Performance Dashboard](Screenshots/Dashboard_Preview.png)
-
+- 
 
 Project Purpose
 To demonstrate practical skills in data preparation, spreadsheet analysis, and business intelligence reporting using Excel and Power BI.
