@@ -38,7 +38,7 @@ The dashboard provides an overview of:
 - Best-performing products.
 - Overall sales and transaction performance.
 
-## Project Files
+Project Files
 - **Excel Workbook:** Original data, cleaned data, and Pivot Table summaries.
 - **Power BI Dashboard:** Interactive sales performance dashboard.
 - **Dashboard Preview:** Screenshot of the completed dashboard.
