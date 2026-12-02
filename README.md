@@ -1,5 +1,5 @@
-LUKAS-SALES-2026
 DESCRIPTION
+
 Lukas Buttersteak – Sales Performance Analysis 2026
 
 Project Overview
